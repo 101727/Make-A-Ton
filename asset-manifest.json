@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Make-A-Ton/static/css/main.24649afa.css",
+    "main.js": "/Make-A-Ton/static/js/main.964ea617.js",
+    "static/js/453.6003887c.chunk.js": "/Make-A-Ton/static/js/453.6003887c.chunk.js",
+    "static/media/IceToMeetYou.mp3": "/Make-A-Ton/static/media/IceToMeetYou.05d3814dcf8a8d2ec0b0.mp3",
+    "static/media/whoosh.mp3": "/Make-A-Ton/static/media/whoosh.dea8c6678db7a3d75c03.mp3",
+    "static/media/panorama.jpg": "/Make-A-Ton/static/media/panorama.05cd1469c447b73c85a7.jpg",
+    "static/media/chill-penguin-hard.png": "/Make-A-Ton/static/media/chill-penguin-hard.100c660b10319b572540.png",
+    "static/media/punk-penguin.png": "/Make-A-Ton/static/media/punk-penguin.5a10af4661b7fba4b112.png",
+    "static/media/baby-penguin-fixed.png": "/Make-A-Ton/static/media/baby-penguin-fixed.ca46d503f883b9d3c4fd.png",
+    "static/media/penguin.mp3": "/Make-A-Ton/static/media/penguin.856fda54cb9ee05877ae.mp3",
+    "static/media/pixil-frame-0.png": "/Make-A-Ton/static/media/pixil-frame-0.596bcf093464e86ac5a2.png",
+    "static/media/shatter.mp3": "/Make-A-Ton/static/media/shatter.586d7fc42acf2a99d0fc.mp3",
+    "index.html": "/Make-A-Ton/index.html",
+    "main.24649afa.css.map": "/Make-A-Ton/static/css/main.24649afa.css.map",
+    "main.964ea617.js.map": "/Make-A-Ton/static/js/main.964ea617.js.map",
+    "453.6003887c.chunk.js.map": "/Make-A-Ton/static/js/453.6003887c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24649afa.css",
+    "static/js/main.964ea617.js"
+  ]
+}
